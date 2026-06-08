@@ -1,0 +1,30 @@
+body {
+    background-color: #f4f8f6;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #d9f2e6;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+h1, h2 {
+    color: #0b5e3c;
+}
+
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    border: none;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+}

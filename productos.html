@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - PescaStore</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">🎣 PescaStore</a>
+
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Inicio</a>
+                <a class="nav-link" href="productos.html">Productos</a>
+                <a class="nav-link" href="carrito.html">Carrito</a>
+                <a class="nav-link" href="historial.html">Historial</a>
+                <a class="nav-link" href="perfil.html">Perfil</a>
+                <a class="nav-link" href="admin.html">Admin</a>
+                <a class="nav-link" href="login.html">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+
+        <h1 class="text-center mb-4">Productos de Pesca</h1>
+
+        <div class="row">
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Caña de Pescar Profesional</h5>
+                        <p class="card-text">
+                            Ideal para pesca deportiva en ríos y lagos.
+                        </p>
+                        <h6>$49.990</h6>
+                        <button class="btn btn-primary w-100" onclick="agregarAlCarrito('Caña de Pescar Profesional', 49990)">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Carrete Spinning</h5>
+                        <p class="card-text">
+                            Carrete resistente para agua dulce y salada.
+                        </p>
+                        <h6>$39.990</h6>
+                        <button class="btn btn-primary w-100" onclick="agregarAlCarrito('Carrete Spinning', 39990)">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Kit de Señuelos</h5>
+                        <p class="card-text">
+                            Set de señuelos para distintas especies.
+                        </p>
+                        <h6>$19.990</h6>
+                        <button class="btn btn-primary w-100" onclick="agregarAlCarrito('Kit de Señuelos', 19990)">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-3">
+            <a href="carrito.html" class="btn btn-success">
+                Ver carrito
+            </a>
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
